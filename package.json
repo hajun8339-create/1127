@@ -1,0 +1,6 @@
+﻿{
+  "name": "excel-quote-request", "version": "1.0.0", "private": true,
+  "scripts": { "start": "node server.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=24" },
+  "dependencies": { "dotenv": "^17.0.0", "exceljs": "^4.4.0", "express": "^5.1.0", "nodemailer": "^7.0.0" }
+}
